@@ -1,10 +1,11 @@
 ## Json
 1. Basic Structure
     * Basic Request Structure:\
-      example: http://localhost:8080/request?type=Requesttype&parameter1=1&parameter2=2
+      example: http://localhost:8080/request?type=Requesttype&parameter1=1&parameter2=2&redirect=/example.jsp 
        
        * Requesttype: type of the Request
        * other Parameter: Parameter for the Request
+       * Redirect: Redirects you to the path after the Request has been validated (Optional)
      
      * Basic Response Structure:
         ```json
@@ -87,11 +88,12 @@
 ## Bean
 1. Basic Structure
     * Basic Request Structure:\
-      example: http://localhost:8080/request?type=Requesttype&format=bean&parameter=value
+      example: http://localhost:8080/request?type=Requesttype&format=bean&parameter=value&redirect=/example.jsp 
        
        * Requesttype: type of the Request
        * Requestformat: Format of the Request
        * other Parameter: Parameter for the Request
+       * Redirect: Redirects you to the path after the Request has been validated (Optional)
      
      * Basic Response Structure:
         * Attributename: "bean"
