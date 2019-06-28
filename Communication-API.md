@@ -15,19 +15,17 @@
     
 2. Requests
     * Userinfo: \
-        example: http://localhost:8080/request?type=UserInfo&id=123456789
+        example: http://localhost:8080/request?type=UserInfo
          * Required Parameter:
              * type: "UserInfo"
-             * id: Id of the User
         * Response Structure:
         ```json
         { "status" : "OK" , "value" : { "_id" : "123456789" , "name" : "Examplename" , "email" : "example@example.com" , "points" : 1337 , "roleid" : "user"}}
         ```
     * CreateGame: \
-         example: http://localhost:8080/request?type=CreateGame&creatorId=123456789&description=bla&options=yes,no
+         example: http://localhost:8080/request?type=CreateGame&description=bla&options=yes,no
         * Required Parameter:
             * type: "CreateGame"
-            * creatorId: UserId that created the Game
             * description: Description of the Game
             * options: Vote Options (Structure: "option1,option2,...")
         * Optional Parameter:
@@ -37,10 +35,9 @@
          { "status" : "OK" , "value" : { "_id" : "123456789abcd"}}
          ``` 
     * CreateBet: \
-         example: http://localhost:8080/request?type=CreateBet&id=123456789&gameId=123456789&amount=42&option=0
+         example: http://localhost:8080/request?type=CreateBet&gameId=123456789&amount=42&option=0
         * Required Parameter:
             * type: "CreateBet"
-            * id: UserId that want to Bet
             * gameId: Id of the game
             * amount: Amount of Points
             * option: Selected Option (Starts at 0)
@@ -70,17 +67,17 @@
         * Required Parameter:
             * type: "BetInfo"
             * gameId: Game id
-            * id / userId: You can get the Bet by the Id of the Bet or the UserId that created the bet
+        * Optional Parameter:
+            * id: You can get the Bet by the Id of the Bet or the UserId that created the bet if you dont provide an id
          * Response Structure:
          ```json
          { "status" : "OK" , "value" :  { "_id" : 0 , "user" : "987654321" , "date" : { "$date" : "2019-06-17T07:34:56.550Z"} , "amount" : 42 , "option" : 0}}
          ```     
     * SetAnswer: \
-         example: http://localhost:8080/request?type=SetAnswer&id=5d07398f94c47b1c2f5ef168&userId=125313392239050752&value=0
+         example: http://localhost:8080/request?type=SetAnswer&id=5d07398f94c47b1c2f5ef168&value=0
         * Required Parameter:
             * type: "SetAnswer"
             * id: Game id
-            * userId: User that wants to set the Answer
             * value: Index of the correct Answer (Starts at 0)
          * Response Structure:
          ```json
@@ -102,20 +99,18 @@
     
 2. Requests
     * UserBean: \
-        example: http://localhost:8080/request?type=UserBean&format=bean&id=123456789
+        example: http://localhost:8080/request?type=UserBean&format=bean
          * Required Parameter:
              * type: "UserBean"
              * format: "bean"
-             * id: Id of the User
         * Response: UserBean
 
     * BetGameBean: \
-        example: http://localhost:8080/request?type=BetGameBean&format=bean&id=tz873ur93rz&userId=123456789
+        example: http://localhost:8080/request?type=BetGameBean&format=bean&id=tz873ur93rz
          * Required Parameter:
              * type: "BetGameBean"
              * format: "bean"
              * id: Id of the Game (Optional if you only need the GameList)
-             * userId: Id of the User (Optional if you only need the GameList)
         * Response: BetGameBean
 
     * BetBean: \
