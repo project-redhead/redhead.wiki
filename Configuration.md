@@ -5,6 +5,7 @@ This project allows you to set configuration values through environment variable
 |`DATABASE_CONNECTION_STRING`|The database connection string for MongoDB (looks like `mongodb://example.com:27017`)|N/A|✅|
 |`OAUTH_DISCORD_ID`|The client ID that's being used during the OAuth process|N/A|✅|
 |`OAUTH_DISCORD_SECRET`|The client secret that's being used during the OAuth process|N/A|✅|
+|`SECRET_KEY`|This secret key is being used for signing JWT tokens and encryption purposes|`mysuperdupersecretkey!123`|❌|
 
 ## Add environment variables to IntelliJ IDEA
 Go to `Run/Debug Configurations` -> Select the Tomcat configuration entry -> `Startup/Connection`
