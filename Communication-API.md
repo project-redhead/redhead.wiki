@@ -1,3 +1,4 @@
+## Json
 1. Basic Structure
     * Basic Request Structure:\
       example: http://localhost:8080/request?type=Requesttype&parameter1=1&parameter2=2
@@ -86,3 +87,42 @@
          { "status" : "OK" , "value" :  "Answer was set!"}
          ``` 
         
+## Bean
+1. Basic Structure
+    * Basic Request Structure:\
+      example: http://localhost:8080/request?type=Requesttype&format=bean&parameter=value
+       
+       * Requesttype: type of the Request
+       * Requestformat: Format of the Request
+       * other Parameter: Parameter for the Request
+     
+     * Basic Response Structure:
+        * Attributename: "bean"
+        * Attributevalue: Contains the Requested Bean
+    
+2. Requests
+    * UserBean: \
+        example: http://localhost:8080/request?type=UserBean&format=bean&id=123456789
+         * Required Parameter:
+             * type: "UserBean"
+             * format: "bean"
+             * id: Id of the User
+        * Response: UserBean
+
+    * BetGameBean: \
+        example: http://localhost:8080/request?type=BetGameBean&format=bean&id=tz873ur93rz&userId=123456789
+         * Required Parameter:
+             * type: "BetGameBean"
+             * format: "bean"
+             * id: Id of the Game (Optional if you only need the GameList)
+             * userId: Id of the User (Optional if you only need the GameList)
+        * Response: BetGameBean
+
+    * BetBean: \
+        example: http://localhost:8080/request?type=BetBean&format=bean&id=1&gameId=tz873ur93rz
+         * Required Parameter:
+             * type: "BetBean"
+             * format: "bean"
+             * id: Id of the Bet
+             * gameId: Id of the Game
+        * Response: BetBean
