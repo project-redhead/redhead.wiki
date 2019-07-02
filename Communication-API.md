@@ -83,6 +83,24 @@
          * Response Structure:
          ```json
          { "status" : "OK" , "value" :  "Answer was set!"}
+         ```  
+    * CreateSuggestion: \
+         example: http://localhost:8080/request?type=CreateSuggestion&content=example
+        * Required Parameter:
+            * type: "CreateSuggestion"
+            * content: Content of the Suggestion
+         * Response Structure:
+         ```json
+         { "status" : "OK" , "value" :  { "_id" : 1}}}
+         ```  
+    * SuggestionInfo: \
+         example: http://localhost:8080/request?type=SuggestionInfo&id=5d07398f94c47b1c2f5ef168
+        * Required Parameter:
+            * type: "SuggestionInfo"
+            * id: Suggestion id
+         * Response Structure:
+         ```json
+         { "status" : "OK" , "value" : { "_id" : 0 , "userId" : "987654321" , "date" : { "$date" : "2019-06-17T07:34:56.550Z"} , "content" : "example", "read" : false}}
          ``` 
         
 ## Bean
@@ -123,3 +141,11 @@
              * id: Id of the Bet
              * gameId: Id of the Game
         * Response: BetBean
+
+    * SuggestionBean: \
+        example: http://localhost:8080/request?type=SuggestionBean&format=bean&id=tz873ur93rz
+         * Required Parameter:
+             * type: "SuggestionBean"
+             * format: "bean"
+             * id: Id of the Suggestion
+        * Response: SuggestionBean
