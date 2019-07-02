@@ -7,7 +7,7 @@ This project allows you to set configuration values through environment variable
 |`OAUTH_DISCORD_SECRET`|The client secret that's being used during the OAuth process|N/A|✅|
 |`OAUTH_DISCORD_REDIRECT`|The redirect URL that's being used after the successful OAuth process|`http://localhost:8080/finishedlogin`|❌|
 |`SECRET_KEY`|This secret key is being used for signing JWT tokens and encryption purposes|`mysuperdupersecretkey!123`|❌|
-
+|`WEBHOOK_URL`| This is the URL used by the Webhook |N/A|✅|
 ## Add environment variables to IntelliJ IDEA
 Go to `Run/Debug Configurations` -> Select the Tomcat configuration entry -> `Startup/Connection`
 1. Check `Pass environment variables`
