@@ -112,6 +112,14 @@
          ```json
          { "status" : "OK" , "value" : "Read was set to: true"}
          ``` 
+    * GetMealToday: \
+         example: http://localhost:8080/request?type=GetMealToday
+        * Required Parameter:
+            * type: "GetMealToday"
+         * Response Structure:
+         ```json
+         { "status" : "OK" , "value" : [{"id":4370483,"name":"Schupfnudeln","category":"Wahlessen 1","prices":{"students":0.95,"employees":0.95,"pupils":0.95,"others":1.2},"notes":["vegetarisches Gericht","Weizen","Eier"]},{"id":4289376,"name":"Langkornreis","category":"Wahlessen 1","prices":{"students":0.75,"employees":0.75,"pupils":0.75,"others":0.95},"notes":["veganes Gericht"]}]}
+         ``` 
         
 ## Bean
 1. Basic Structure
