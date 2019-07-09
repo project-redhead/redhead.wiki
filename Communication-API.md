@@ -19,6 +19,8 @@
         example: http://localhost:8080/request?type=UserInfo
          * Required Parameter:
              * type: "UserInfo"
+        * Optional Parameter:
+            * id: Id of the User
         * Response Structure:
         ```json
         { "status" : "OK" , "value" : { "_id" : "123456789" , "name" : "Examplename" , "email" : "example@example.com" , "points" : 1337 , "roleid" : "user"}}
