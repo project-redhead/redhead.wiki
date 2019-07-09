@@ -120,6 +120,14 @@
          ```json
          { "status" : "OK" , "value" : [{"id":4370483,"name":"Schupfnudeln","category":"Wahlessen 1","prices":{"students":0.95,"employees":0.95,"pupils":0.95,"others":1.2},"notes":["vegetarisches Gericht","Weizen","Eier"]}]}
          ``` 
+    * ClaimReward: \
+         example: http://localhost:8080/request?type=ClaimReward
+        * Required Parameter:
+            * type: "ClaimReward"
+         * Response Structure:
+         ```json
+         { "status" : "OK" , "value" : "42"}
+         ``` 
         
 ## Bean
 1. Basic Structure
